@@ -4,7 +4,7 @@
 [![GitHub forks](https://img.shields.io/github/forks/MineGarp/THLanguage_Bedrock?style=social)](https://github.com/MineGarp/THLanguage_Bedrock/network/members)
 ![GitHub Downloads](https://img.shields.io/github/downloads/MineGarp/THLanguage_Bedrock/total)
 [![Discord](https://img.shields.io/discord/992026973746511912?label=Discord&logo=discord)](https://discord.gg/mvZChPs72R)
-![Minecraft Bedrock 26.60](https://img.shields.io/badge/Minecraft_Bedrock-26.60-brightgreen.svg)
+![Minecraft Bedrock 26.70](https://img.shields.io/badge/Minecraft_Bedrock-26.70-brightgreen.svg)
 
 โปรเจกต์รีซอร์ซแพ็กภาษาไทยสำหรับเกม **Minecraft: Bedrock Edition** ที่สมบูรณ์และอัปเดตที่สุด จัดทำและดูแลโดยชุมชน **MineGarp (มายก๊าบดอทเป็ด)** โดยมีเป้าหมายเพื่อมอบประสบการณ์การเล่นเกมฉบับภาษาไทยที่ถูกต้องและเป็นธรรมชาติที่สุดสำหรับผู้เล่นทุกคน
 
@@ -35,7 +35,7 @@ This project is open source. Everyone can access the source code, use it, and co
 
 ## ℹ️ ปัญหาที่รับทราบแล้ว (Known Issues)
 
-- ปัญหาการแสดงผลฟอนต์ Unicode ที่ยังคงเหลือจากการแก้ไข [(MCPE-166005)](https://bugs.mojang.com/browse/MCPE/issues/MCPE-166005) - [MCPE-224612](https://bugs.mojang.com/browse/MCPE/issues/MCPE-224612)
+- ปัญหาการแสดงผลฟอนต์ Unicode เช่นสระอำ ที่ยังคงเหลือจากการแก้ไข [MCPE-166005](https://bugs.mojang.com/browse/MCPE/issues/MCPE-166005) - [MCPE-224612](https://bugs.mojang.com/browse/MCPE/issues/MCPE-224612)
 - คอนเทนต์เนื้อหาใน Marketplace/My Content (เนื้อหาของฉัน) ไม่แสดงผล - [MCPE-224860](https://bugs.mojang.com/browse/MCPE-224860)<br>
 
 ## 📚 แหล่งอ้างอิงข้อมูล (References)
@@ -45,7 +45,7 @@ This project is open source. Everyone can access the source code, use it, and co
 * **[Minecraft Wiki (ภาษาไทย)](https://th.minecraft.wiki/)** - สำหรับอ้างอิงคำศัพท์เฉพาะทางเทคนิคและชื่อไอเทมต่าง ๆ ภายในเกม
 * **[Crowdin (Minecraft)](https://crowdin.com/project/minecraft/th)** - แพลตฟอร์มการแปลภาษาอย่างเป็นทางการของ Minecraft: Java Edition 
 
-#### หมายเหตุ: โปรเจกต์นี้ได้ปรับแต่งคำแปลโดยใช้ **AI**
+#### หมายเหตุ: โปรเจกต์นี้มีการปรับปรุงและเรียบเรียงคำแปลโดยใช้ปัญญาประดิษฐ์ (AI) เพื่อให้เนื้อหามีความถูกต้อง เหมาะสม และสอดคล้องกับบริบทมากยิ่งขึ้น
 
 ## 🧂 แอดออน & รีซอร์ซแพ็กที่รองรับ (Compatible Add-Ons & Resource packs)
 
